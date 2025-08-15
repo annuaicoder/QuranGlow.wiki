@@ -6,10 +6,8 @@
 - Mobile-friendly design
 
 ## 🚧 In Progress
-- Add offline reading mode
-- Improve Tajweed rule highlighting
+- Remove clutter when reciting quran.
 
 ## 🗓 Planned
 - Search feature
 - Audio recitation playback
-- Multiple translations
